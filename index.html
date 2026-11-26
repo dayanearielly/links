@@ -70,6 +70,10 @@
     padding:3px 10px;border-radius:999px;box-shadow:0 2px 8px rgba(89,69,96,.15);
   }
 
+  .btn.black{background:#1d0f22;color:var(--branco);border-color:#B197B4;box-shadow:0 0 0 2px rgba(181,220,212,.55),0 8px 24px rgba(89,69,96,.35)}
+  .btn.black:hover{background:#2a1631}
+  .btn.black .icone{background:rgba(181,220,212,.18);color:var(--menta);border:none}
+  .btn.black .selo{background:var(--lilas);color:#1d0f22}
   footer{margin-top:auto;padding-top:56px;font-size:12.5px;font-weight:700;opacity:.75;text-align:center}
   footer small{display:block;margin-top:6px;font-size:10.5px;font-weight:600;opacity:.85}
   @media (prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -82,18 +86,22 @@
   <p class="bio">💕 Vista seu pequeno com amor 👶<br>Moda bebê e infantil | P ao 16<br>🚚 Envio para todo o Brasil</p>
 
   <div class="links">
+    <a id="b-site" class="btn black" href="#">
+      <span class="selo">Black</span>
+      <span class="icone i-site">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+      </span>
+      <span class="texto">
+        <span class="titulo">Black Amor de Mãe</span>
+        <span class="sub">Leve 3, pague 2 · até 30/11</span>
+      </span>
+    </a>
+
     <a id="b-whatsapp" class="btn" href="#">
       <span class="icone i-whats">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 20l1.2-4A8.5 8.5 0 1 1 8.4 19z"/></svg>
       </span>
       <span class="texto"><span class="titulo">Atendimento personalizado no WhatsApp</span></span>
-    </a>
-
-    <a id="b-site" class="btn" href="#">
-      <span class="icone i-site">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
-      </span>
-      <span class="texto"><span class="titulo">Compre com agilidade no site</span></span>
     </a>
 
     <a id="b-vip" class="btn vip" href="#">
@@ -120,7 +128,7 @@ const CONFIG = {
   whatsappNumero: "5531998605457",
   whatsappMensagem: "Oi, Day! Vim pelo Instagram 💕",
   grupoVip: "https://chat.whatsapp.com/BRqZPKC2IvgDctLlFmn6AW",
-  site: "https://amordemaeshop.com.br/?utm_source=instagram&utm_medium=bio&utm_campaign=linkbio"
+  site: "https://amordemaeshop.com.br/black-friday-1pi7g/?utm_source=instagram&utm_medium=bio&utm_campaign=black2026"
 };
 /* ===================================================== */
 const wa = "https://wa.me/" + CONFIG.whatsappNumero + "?text=" + encodeURIComponent(CONFIG.whatsappMensagem);
