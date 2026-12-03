@@ -37,7 +37,8 @@
   }
 
   .logo{width:230px;max-width:70%;height:auto;margin:36px 0 18px;filter:drop-shadow(0 6px 14px rgba(89,69,96,.12))}
-  .bio{font-size:15px;line-height:1.5;text-align:center;font-weight:700;max-width:320px;margin-bottom:30px}
+  .slogan{font-size:clamp(17px,5.2vw,21px);line-height:1.25;text-align:center;font-weight:800;white-space:nowrap;margin-bottom:8px}
+  .bio{font-size:15px;line-height:1.55;text-align:center;font-weight:700;max-width:320px;margin-bottom:30px}
 
   .links{width:100%;display:flex;flex-direction:column;gap:16px}
   .btn{
@@ -60,9 +61,12 @@
   .i-whats{background:var(--menta);color:var(--ameixa)}
   .i-site{background:var(--rosinha);color:var(--ameixa);border:1px solid rgba(177,151,180,.4)}
 
-  .btn.vip{background:var(--ameixa);color:var(--branco);border-color:var(--ameixa);box-shadow:0 8px 24px rgba(89,69,96,.28)}
-  .btn.vip:hover{background:#4c3a52}
-  .btn.vip .icone{background:rgba(255,255,255,.16);color:var(--branco)}
+  .i-vip{background:var(--lilas);color:var(--branco)}
+  .btn.destaque{min-height:72px;background:var(--ameixa);color:var(--branco);border-color:var(--ameixa);box-shadow:0 8px 24px rgba(89,69,96,.28)}
+  .btn.destaque:hover{background:#4c3a52}
+  .btn.destaque .icone{background:rgba(255,255,255,.16);color:var(--branco)}
+  .btn.destaque .titulo{font-size:17px}
+  .btn.destaque .sub{opacity:.9}
   .selo{
     position:absolute;top:-10px;right:14px;
     background:var(--menta);color:var(--ameixa);
@@ -70,7 +74,7 @@
     padding:3px 10px;border-radius:999px;box-shadow:0 2px 8px rgba(89,69,96,.15);
   }
 
-  footer{margin-top:auto;padding-top:56px;font-size:12.5px;font-weight:700;opacity:.75;text-align:center}
+  footer{margin-top:auto;padding-top:56px;font-size:12.5px;font-weight:700;opacity:.75;text-align:center;line-height:1.7}
   footer small{display:block;margin-top:6px;font-size:10.5px;font-weight:600;opacity:.85}
   @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -79,37 +83,44 @@
 <main class="page">
   <img class="logo" src="logo.png" alt="Amor de Mãe · Moda bebê e infantil">
 
-  <p class="bio">💕 Vista seu pequeno com amor 👶<br>Moda bebê e infantil | P ao 16<br>🚚 Envio para todo o Brasil</p>
+  <p class="slogan">💕 Vista seu pequeno com Amor!</p>
+  <p class="bio">Moda bebê e infantil | P ao 16<br>🛵 Entregas em Itabirito-MG<br>📦 Enviamos para todo o Brasil</p>
 
   <div class="links">
-    <a id="b-whatsapp" class="btn" href="#">
-      <span class="icone i-whats">
+    <a id="b-whatsapp" class="btn destaque" href="#">
+      <span class="icone">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 20l1.2-4A8.5 8.5 0 1 1 8.4 19z"/></svg>
       </span>
-      <span class="texto"><span class="titulo">Atendimento personalizado no WhatsApp</span></span>
+      <span class="texto">
+        <span class="titulo">Comprar pelo WhatsApp</span>
+        <span class="sub">Te ajudo a escolher o look ideal!</span>
+      </span>
     </a>
 
     <a id="b-site" class="btn" href="#">
       <span class="icone i-site">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
       </span>
-      <span class="texto"><span class="titulo">Compre com agilidade no site</span></span>
+      <span class="texto">
+        <span class="titulo">Comprar pelo site</span>
+        <span class="sub">Confira os modelos disponíveis</span>
+      </span>
     </a>
 
-    <a id="b-vip" class="btn vip" href="#">
-      <span class="selo">VIP</span>
-      <span class="icone">
+    <a id="b-vip" class="btn" href="#">
+      <span class="icone i-vip">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 8l4.5 3.5L12 5l4.5 6.5L21 8l-2 10H5z"/></svg>
       </span>
       <span class="texto">
-        <span class="titulo">Entre no Grupo VIP</span>
-        <span class="sub">Novidades e ofertas antes de todo mundo</span>
+        <span class="titulo">Entrar no Grupo VIP</span>
+        <span class="sub">Novidades e ofertas em primeira mão</span>
       </span>
     </a>
   </div>
 
   <footer>
-    Amor de Mãe · Itabirito/MG
+    Amor de Mãe · Desde 2022<br>
+    Itabirito — Minas Gerais
     <small>Usamos cookies do Google Analytics para entender as visitas a esta página.</small>
   </footer>
 </main>
